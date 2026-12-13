@@ -1,75 +1,56 @@
-# React + TypeScript + Vite
+# Kullanıcı Yönetimi Uygulaması
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Web Geliştirme JavaScript eğitim programı kapsamında hazırlanmış bir CRUD projesidir.
+Kullanıcılar ilk açılışta JSONPlaceholder API'sinden alınır, değişiklikler LocalStorage'da saklanır.
 
-Currently, two official plugins are available:
+## Ekran Görüntüsü
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Uygulama ekran görüntüsü](screenshots/uygulama.png)
 
-## React Compiler
+## Bağlantılar
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Canlı demo (Netlify): https://kullanici-yonetimi.netlify.app
+- GitHub: https://github.com/emirszgn/kullanici-yonetimi
 
-## Expanding the ESLint configuration
+## Kullanılan Teknolojiler
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- ReactJS
+- TypeScript
+- Vite
+- Pure CSS
+- LocalStorage
+- VS Code (IDE)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Özellikler
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- **Ekleme:** Form ile yeni kullanıcı eklenir.
+- **Listeleme:** Kullanıcılar kartlar halinde gösterilir.
+- **Güncelleme:** "Düzenle" butonu ile bilgiler değiştirilir.
+- **Silme:** "Sil" butonu ile kullanıcı onay sonrası silinir.
+- Toplam, API'den gelen ve lokal eklenen kullanıcı sayıları gösterilir.
+- "API'den Yenile" ile veriler başlangıç haline döner.
+- Mobil uyumlu tasarım.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Klasör Yapısı
 
 ```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+src/
+├── components/   UserForm, UserList, UserCard
+├── pages/        HomePage
+├── interfaces/   User
+├── utils/        api, storage
+├── App.tsx
+├── main.tsx
+└── index.css
 ```
+
+## Kurulum ve Çalıştırma
+
+```bash
+git clone https://github.com/emirszgn/kullanici-yonetimi.git
+cd kullanici-yonetimi
+npm install
+npm run dev
+```
+
+Yayın için derleme: `npm run build` (çıktı klasörü: `dist`)
