@@ -3,9 +3,19 @@
 Web Geliştirme JavaScript eğitim programı kapsamında hazırlanmış bir CRUD projesidir.
 Kullanıcılar ilk açılışta JSONPlaceholder API'sinden alınır, değişiklikler LocalStorage'da saklanır.
 
-## Ekran Görüntüsü
+## Ekran Görüntüleri
 
-![Uygulama ekran görüntüsü](screenshots/uygulama.png)
+### Listeleme
+
+![Listeleme](screenshots/listele.png)
+
+### Ekleme ve Güncelleme
+
+![Ekleme ve güncelleme](screenshots/ekle&düzenle.png)
+
+### Silme
+
+![Silme](screenshots/sil.png)
 
 ## Bağlantılar
 
